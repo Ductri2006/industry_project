@@ -4,8 +4,8 @@
   "class_weight": "balanced",
   "k": 40,
   "train_time_seconds": {
-    "logistic_regression": 0.04251179995480925,
-    "random_forest": 0.20913630002178252
+    "logistic_regression": 0.09641060000012658,
+    "random_forest": 0.41897130000006655
   },
   "selected_original_columns": [
     14,
@@ -49,6 +49,6 @@
     455,
     510
   ],
-  "threshold_lr": 0.8361449176583013,
+  "threshold_lr": 0.8361449176581877,
   "threshold_rule": "F1 Fail cao nhất trên OOF-train; bằng F1 thì chọn ngưỡng cao hơn"
 }
